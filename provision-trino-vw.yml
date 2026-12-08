@@ -1,7 +1,7 @@
 ---
 # Provision a Trino Virtual Warehouse on a CDW-capable CDP environment.
 #
-# Trino VW support landed in cloudera.cloud @ 5ad1809 (#307); pinned at main e7f1cea, where
+# Trino VW support landed in cloudera.cloud @ 5ad1809; pinned at main e7f1cea, where
 # dw_cluster takes `env` + `aws: {lb_subnets, worker_subnets}`. This chains the full stack:
 #   1. Activate a CDW cluster on the environment      (dw_cluster)
 #   2. Create a Database Catalog inside it            (dw_database_catalog)
